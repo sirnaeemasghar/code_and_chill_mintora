@@ -4,6 +4,8 @@
 
 ## Credits & Disclaimer
 
+**This is not my original design.** I wrote my own recreation code for Mintora as a learning and showcase project, using the original Code and Chill preview as a reference. The original design and product belong to Code and Chill. This repository also includes published frontend bundles as described below; I do not claim authorship of those third-party components.
+
 > **Disclaimer:** I am **not** the original creator of Mintora. I saw this design, liked it, and recreated this frontend preview for learning and showcase purposes. All original design and product rights belong to the original creators—no copyright infringement is intended.
 
 - **Original Creators / Full Source Code:** Full credit goes to **Code and Chill**. If you want to purchase the complete original source code, please visit their official website: [https://codeandchill.store/](https://codeandchill.store/).

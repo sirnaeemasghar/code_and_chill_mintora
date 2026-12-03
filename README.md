@@ -4,18 +4,15 @@
 
 ## Credits & Disclaimer
 
-**This is not my original design.** I wrote my own recreation code for Mintora as a learning and showcase project, using the original Code and Chill preview as a reference. The original design and product belong to Code and Chill. This repository also includes published frontend bundles as described below; I do not claim authorship of those third-party components.
+This is an unofficial, independently developed frontend recreation created for learning and demonstration. I wrote the recreation code using the publicly accessible website as a visual reference. I do not claim ownership of the original design, branding, or third-party materials.
 
-> **Disclaimer:** I am **not** the original creator of Mintora. I saw this design, liked it, and recreated this frontend preview for learning and showcase purposes. All original design and product rights belong to the original creators—no copyright infringement is intended.
+The original design inspiration is credited to [Code and Chill](https://codeandchill.store/). This project is not affiliated with, endorsed by, or an official release of Code and Chill. For the official template, visit the original creator's website.
 
-- **Original Creators / Full Source Code:** Full credit goes to **Code and Chill**. If you want to purchase the complete original source code, please visit their official website: [https://codeandchill.store/](https://codeandchill.store/).
-- **This Repository:** If this recreation looks good or suits your needs, feel free to download the source code from this GitHub repository—and if you find it helpful, please hit the **Star** button!
-
----
+Any rights in third-party materials remain with their respective owners. Public access to this repository does not grant permission to reuse third-party materials. Please ensure you have the necessary permissions before reuse or redistribution.
 
 ## Local Preview
 
-This local preview uses the published Mintora frontend bundles, including the original styles, animations, and demo data. The browser build lives in `public/mintora`. The preview runs locally and banking actions use demo data stored in the browser.
+The local frontend demonstration lives in `public/mintora`. Banking actions use demo data stored in the browser.
 
 Start the preview with Node.js 20 or newer:
 
